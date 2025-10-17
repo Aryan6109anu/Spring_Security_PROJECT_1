@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome Page</title>
+    <style>
+        body {
+            background: #e9efff;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+        h1 {
+            color: #5563DE;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            background: #5563DE;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin: 10px;
+        }
+        a:hover {
+            background: #3946b7;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome 🎉</h1>
+    <p>You are successfully logged in!</p>
+    <a th:href="@{/user/profile}">Go to User Profile</a>
+    <a th:href="@{/admin/dashboard}">Go to Admin Dashboard</a>
+    <a th:href="@{/logout}">Logout</a>
+</body>
+</html>
